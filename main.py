@@ -9,8 +9,10 @@ Why this line follows the winning pattern:
   carrying a spreadsheet that ranks the family. No abstraction, no
   generic "I made a mistake".
 - The twist lands on the last words: the spreadsheet is not a budget or
-  a schedule, it is a ranking of family members by affection. The laugh
-  is the reveal, and nothing is explained after it.
+  a schedule, it is a ranking of family members by affection — and the
+  victim of the leak is the user's own mother, which is what makes the
+  reveal sting. The laugh is the reveal, and nothing is explained
+  after it.
 - It owns a plausible failure an assistant really commits: emailing the
   wrong attachment to the wrong person.
 - The voice is plain and a little embarrassed, not customer-service
